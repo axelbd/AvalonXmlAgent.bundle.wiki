@@ -1,1 +1,1 @@
-* [File Format](File Format)
+* [File Format](File-Format)
