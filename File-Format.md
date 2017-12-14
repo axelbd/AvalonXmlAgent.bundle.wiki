@@ -11,41 +11,41 @@ Media/
 ├───Movies/
 │   └───Rogue One A Star Wars Story (2016)/
 │       └───Rogue One A Star Wars Story (2016).mkv
-│       └───Rogue One A Star Wars Story (2016).nfo
+│       └───Rogue One A Star Wars Story (2016).xml
 └───TV Shows/   
     └───Doctor Who (2005)/
-        ├───tvshow.nfo
+        ├───tvshow.xml
         ├───Specials/
         │   └───Doctor Who (2005) - s00e83 - The Day of the Doctor.720p.mkv
         │   └───Doctor Who (2005) - s00e83 - The Day of the Doctor.480p.mkv
-        │   └───Doctor Who (2005) - s00e83.nfo
+        │   └───Doctor Who (2005) - s00e83.xml
         └───Season 03/
             └───Doctor Who (2005) - s03e10 - Blink.mkv
-            └───Doctor Who (2005) - s03e10.nfo
-            └───Doctor Who (2005) - s03e10 - Blink.nfo
+            └───Doctor Who (2005) - s03e10.xml
+            └───Doctor Who (2005) - s03e10 - Blink.xml
 ```
-There are two nfo naming convention for episode and movie. Standard naming is recommended because Plex will choose the best version when refreshing metadata. If you use `File` naming, the nfo may changes if you are better version. The thumbnail of an episode should follow the same naming.
+There are two xml naming convention for episode and movie. Standard naming is recommended because Plex will choose the best version when refreshing metadata. If you use `File` naming, the xml may changes if you are better version. The thumbnail of an episode should follow the same naming.
 
 ### Standard (Recommend)
 #### Episode
 ```
-<show name> - s<season>e<episode>.nfo
+<show name> - s<season>e<episode>.xml
 ```
 
 #### Movie
 ```
-<moive name> (<year>).nfo
+<moive name> (<year>).xml
 ```
 
 ### File (Not recommend)
 #### Episode && Movie
 ```
-<File name>.nfo
+<File name>.xml
 ```
 
 ## Show
-`tvshow.nfo` show be in the show level folder.
-### nfo
+`tvshow.xml` show be in the show level folder.
+### XML
 ```xml
 <tvshow>
     <title></title>
@@ -92,7 +92,7 @@ There are two nfo naming convention for episode and movie. Standard naming is re
 
 ## Episode
 
-### nfo
+### XML
 ```xml
 <episodedetails>
     <title></title>
@@ -120,7 +120,7 @@ There are two nfo naming convention for episode and movie. Standard naming is re
 
 ## Movie
 
-### nfo
+### XML
 ```xml
 <movie>
     <title></title>
