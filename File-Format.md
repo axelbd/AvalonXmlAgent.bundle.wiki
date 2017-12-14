@@ -1,5 +1,3 @@
-# File Format
-
 * [Naming](#naming)
 * [Show](#show)
 * [Episode](#episode)
