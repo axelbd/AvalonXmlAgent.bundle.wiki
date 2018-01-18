@@ -1,0 +1,206 @@
+## TV show XML
+**tvshow.xml**
+```xml
+<tvshow>
+    <title>AIR</title>
+    <originaltitle>AIR</originaltitle>
+    <sorttitle>えあー</sorttitle>
+    <set>AIR</set>
+    <mpaa>TV-14</mpaa>
+    <plot>いつでもどんな時でも、そばにいてくれるんだね…
+
+国崎往人は旅を続ける人形使い。「法術」と呼ばれる不思議な力を用いて、道行く人々に芸を見せることで生きてきた。
+
+彼は幼い頃に母が繰り返し語ってくれた「今も空にいるという翼を持った少女」を密かに捜していた。
+
+ある夏の日、偶然立ち寄った海沿いの街で、往人は一人の少女と出会う。それが全ての始まりだった…。</plot>
+    <tagline></tagline>
+    <rating>7.6</rating>
+    <premiered>2005-01-06</premiered>
+    <studio>京都アニメーション</studio>
+    <genre>憂鬱</genre>
+    <genre>感動</genre>
+    <genre>悲劇</genre>
+    <genre>励まし</genre>
+    <genre>癒し</genre>
+    <genre>ハーレム</genre>
+    <actor>
+        <name>川上とも子</name>
+        <role>神尾観鈴</role>
+        <thumb>https://example.com/cast/川上とも子.jpg</thumb>
+    </actor>
+    <actor>
+        <name>小野大輔</name>
+        <role>国崎往人</role>
+        <thumb>https://example.com/cast/小野大輔.jpg</thumb>
+    </actor>
+    <actor>
+        <name>岡本麻見</name>
+        <role>霧島佳乃</role>
+        <thumb>https://example.com/cast/岡本麻見.jpg</thumb>
+    </actor>
+    <actor>
+        <name>柚木涼香</name>
+        <role>遠野美凪</role>
+        <thumb>https://example.com/cast/柚木涼香.jpeg</thumb>
+    </actor>
+    <actor>
+        <name>久川綾</name>
+        <role>神尾晴子</role>
+        <thumb>https://example.com/cast/久川綾.jpg</thumb>
+    </actor>
+    <actor>
+        <name>冬馬由美</name>
+        <role>霧島聖</role>
+        <thumb>https://example.com/cast/冬馬由美.jpg</thumb>
+    </actor>
+    <actor>
+        <name>田村ゆかり</name>
+        <role>みちる</role>
+        <thumb>https://example.com/cast/田村ゆかり.png</thumb>
+    </actor>
+    <actor>
+        <name>今野宏美</name>
+        <role>ポテト</role>
+        <thumb>https://example.com/cast/今野宏美.jpg</thumb>
+    </actor>
+    <actor>
+        <name>神奈延年</name>
+        <role>柳也</role>
+        <thumb>https://example.com/cast/神奈延年.jpg</thumb>
+    </actor>
+    <actor>
+        <name>西村ちなみ</name>
+        <role>神奈備命</role>
+        <thumb>https://example.com/cast/西村ちなみ.jpg</thumb>
+    </actor>
+    <actor>
+        <name>井上喜久子</name>
+        <role>裏葉</role>
+        <thumb>https://example.com/cast/井上喜久子.jpg</thumb>
+    </actor>
+    <actor>
+        <name>斎藤千和</name>
+        <role>柳也(少年時代)</role>
+        <thumb>https://example.com/cast/斎藤千和.jpg</thumb>
+    </actor>
+    <actor>
+        <name>潘恵子</name>
+        <role>八百比丘尼</role>
+        <thumb>https://example.com/cast/潘恵子.jpg</thumb>
+    </actor>
+</tvshow>
+```
+
+## Episode
+**AIR - s01e01.xml**
+```xml
+<episodedetails>
+    <title>かぜ ~breeze~</title>
+    <episode>1</episode>
+    <aired>2005-01-07</aired>
+    <mpaa>TV-14</mpaa>
+    <plot>国崎往人は人形使い。「法術」と呼ばれる不思議な力で人々に芸を見せながら旅を続けてきた。
+
+ある夏の日、いつものように芸を見せる往人。だが子供たちにバカにされ全く稼げない。空腹のあまり堤防で行き倒れていた往人の前に、観鈴という少女が現れる。</plot>
+    <director>石原立也</director>
+    <writer>志茂文彦</writer>
+    <rating></rating>
+</episodedetails>
+```
+## Movie XML
+**Fate stay night UNLIMITED BLADE WORKS (2010).xml**
+```xml
+<movie>
+    <title>Fate/stay night UNLIMITED BLADE WORKS</title>
+    <originaltitle>Fate/stay night UNLIMITED BLADE WORKS</originaltitle>
+    <sorttitle>ふぇいと すていないと あんりみてっどぶれいどわーくす</sorttitle>
+    <set>Fate/stay night</set>
+    <rating>6.8</rating>
+    <releasedate>2010-01-23</releasedate>
+    <plot>街を焼き尽くす大災害が発生し、衛宮士郎は全てを失う。士郎は、魔術師を名乗る人物に引き取られる。それから10年間、士郎は養父の想いを継いで、“正義の味方”になろうと魔術の鍛錬を重ねる。しかし魔術師の家系でないためその才能のない士郎は、1つしか魔術を身につけることができなかった。ある日士郎は、“聖杯戦争”という魔術師同士の戦いに巻き込まれてしまう。それは、手にした者の願いを叶えるという聖杯を巡る戦いだった。そして偶然、サーヴァントと呼ばれる使い魔の1人・セイバーと契約を交わす。こうして意にそぐわないままマスターとなった士郎だったが、10年前の大災害も聖杯戦争が原因であると知ると、あの惨劇を繰り返さないために戦いに、身を投じる覚悟を決める。</plot>
+    <tagline>我に従え―― ならばこの運命、汝が剣に預けよう</tagline>
+    <mpaa>PG12</mpaa>
+    <genre>魔法</genre>
+    <genre>現代ファンタジー</genre>
+    <genre>ファンタジー</genre>
+    <writer>佐藤卓哉</writer>
+    <studio>スタジオディーン</studio>
+    <director>山口祐司</director>
+    <actor>
+        <name>諏訪部順一</name>
+        <role>アーチャー</role>
+        <thumb>https://example.com/cast/諏訪部順一.jpg</thumb>
+    </actor>
+    <actor>
+        <name>杉山紀彰</name>
+        <role>衛宮士郎</role>
+        <thumb>https://example.com/cast/杉山紀彰.jpg</thumb>
+    </actor>
+    <actor>
+        <name>植田佳奈</name>
+        <role>遠坂凛</role>
+        <thumb>https://example.com/cast/植田佳奈.jpg</thumb>
+    </actor>
+    <actor>
+        <name>川澄綾子</name>
+        <role>セイバー</role>
+        <thumb>https://example.com/cast/川澄綾子.jpg</thumb>
+    </actor>
+    <actor>
+        <name>三木眞一郎</name>
+        <role>アサシン</role>
+        <thumb>https://example.com/cast/三木眞一郎.jpg</thumb>
+    </actor>
+    <actor>
+        <name>西前忠久</name>
+        <role>バーサーカー</role>
+        <thumb>https://example.com/cast/西前忠久.jpg</thumb>
+    </actor>
+    <actor>
+        <name>田中敦子</name>
+        <role>キャスター</role>
+        <thumb>https://example.com/cast/田中敦子.jpg</thumb>
+    </actor>
+    <actor>
+        <name>関智一</name>
+        <role>ギルガメッシュ</role>
+        <thumb>https://example.com/cast/関智一.jpg</thumb>
+    </actor>
+    <actor>
+        <name>門脇舞以</name>
+        <role>イリヤスフィール・フォン・アインツベルン</role>
+        <thumb>https://example.com/cast/門脇舞以.jpg</thumb>
+    </actor>
+    <actor>
+        <name>中田譲治</name>
+        <role>言峰綺礼</role>
+        <thumb>https://example.com/cast/中田譲治.jpg</thumb>
+    </actor>
+    <actor>
+        <name>中多和宏</name>
+        <role>葛木宗一郎</role>
+        <thumb>https://example.com/cast/中多和宏.jpg</thumb>
+    </actor>
+    <actor>
+        <name>神奈延年</name>
+        <role>ランサー</role>
+        <thumb>https://example.com/cast/神奈延年.jpg</thumb>
+    </actor>
+    <actor>
+        <name>下屋則子</name>
+        <role>間桐桜</role>
+        <thumb>https://example.com/cast/下屋則子.jpg</thumb>
+    </actor>
+    <actor>
+        <name>神谷浩史</name>
+        <role>間桐慎二</role>
+        <thumb>https://example.com/cast/神谷浩史.jpg</thumb>
+    </actor>
+    <actor>
+        <name>浅川悠</name>
+        <role>ライダー</role>
+        <thumb>https://example.com/cast/浅川悠.jpg</thumb>
+    </actor>
+</movie>
+```
