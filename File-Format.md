@@ -71,12 +71,12 @@ There are two xml naming convention for episode and movie. Standard naming is re
 |:-------------:|:--------:|:--------:|:-------:|-------------------------------------------------------------------------|
 |     tvshow    |     Y    |     N    |   N/A   | Root tag                                                                |
 |     title     |     Y    |     N    |    Y    | Title. Need for match.                                                  |
-| originaltitle |     N    |     N    |    N    | Original Title. Plex does not accept it.                                |
+| originaltitle |     N    |     N    |    Y<sup>2</sup>   | Original Title. Plex does not accept it.                                |
 |   sorttitle   |     N    |     N    |    Y    | Sort Title.                                                             |
 |      set      |     N    |     Y    |    Y    | Collections.                                                            |
 |      mpaa     |     N    |     N    |    Y    | Content Rating.                                                         |
 |      plot     |     N    |     N    |    Y    | Summary.                                                                |
-|    tagline    |     N    |     N    |    N    | Tagline. Plex does not accept it.                                       |
+|    tagline    |     N    |     N    |    Y<sup>2</sup>   | Tagline. Plex does not accept it.                                       |
 |     rating    |     N    |     N    |    Y    | Rating.                                                                 |
 |   premiered   |     N    |     N    |    Y    | Originally Available. Format: yyyy-mm-dd                                |
 |     studio    |     N    |     N    |    Y    | Studio.                                                                 |
@@ -86,7 +86,9 @@ There are two xml naming convention for episode and movie. Standard naming is re
 |      role     |     N    |     N    |    Y    | Cast Role.                                                              |
 |     thumb     |     N    |     N    |    Y    | Cast Thumbnail. It should be a URL with of a square image.<sup>1</sup>  |
 
-<sup>1</sup>Square image works the best because the circle will be the center of image.
+<sup>1</sup> Square image works the best because the circle will be the center of image.
+
+<sup>2</sup> You need to set the Plex token in agent setting. Note that using this will **NOT** respect the lock on the field.
 
 ## Episode
 
@@ -153,7 +155,8 @@ There are two xml naming convention for episode and movie. Standard naming is re
 |      set      |     N    |     Y    |    Y    | Collections.                                                            |
 |      mpaa     |     N    |     N    |    Y    | Content Rating.                                                         |
 |      plot     |     N    |     N    |    Y    | Summary.                                                                |
-|    tagline    |     N    |     N    |    N    | Tagline. Plex does not accept it.                                       |
+|    tagline    |     N    |     N    |    Y    | Tagline.
+|
 |     rating    |     N    |     N    |    Y    | Rating.                                                                 |
 |   premiered   |     N    |     N    |    Y    | Originally Available. Format: yyyy-mm-dd                                |
 |     studio    |     N    |     N    |    Y    | Studio.                                                                 |
