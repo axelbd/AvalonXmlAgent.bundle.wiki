@@ -204,3 +204,27 @@
     </actor>
 </movie>
 ```
+
+## Album
+**album.xml**
+```xml
+<album>
+    <aired></aired>
+    <rating></rating>
+    <set></set>
+    <summary></summary>
+    <genre></genre>
+</album>
+```
+
+## Artist
+**artist.xml**
+```xml
+<artist>
+    <set></set>
+    <rating></rating>
+    <summary></summary>
+    <genre></genre>
+</artist>
+
+```
