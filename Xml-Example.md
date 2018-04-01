@@ -214,6 +214,7 @@
     <set></set>
     <summary></summary>
     <genre></genre>
+<
 </album>
 ```
 
@@ -225,6 +226,7 @@
     <rating></rating>
     <summary></summary>
     <genre></genre>
+    <similar></similar>
 </artist>
 
 ```
