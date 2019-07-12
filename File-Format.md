@@ -157,7 +157,7 @@ There are two xml naming convention for episode and movie. Standard naming is re
 |      plot     |     N    |     N    |    Y    | Summary.                                                                |
 |    tagline    |     N    |     N    |    Y    | Tagline.                                                                |
 |     rating    |     N    |     N    |    Y    | Rating.                                                                 |
-|   premiered   |     N    |     N    |    Y    | Originally Available. Format: yyyy-mm-dd                                |
+|  releasedate  |     N    |     N    |    Y    | Originally Available. Format: yyyy-mm-dd                                |
 |     studio    |     N    |     N    |    Y    | Studio.                                                                 |
 |     genre     |     N    |     Y    |    Y    | Genres.                                                                 |
 |     actor     |     N    |     Y    |    Y    | Cast.                                                                   |
